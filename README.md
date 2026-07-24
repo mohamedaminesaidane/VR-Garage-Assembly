@@ -17,7 +17,7 @@ The objective on each table is to:
 
 | Table Overview | Assembly in progress |
 |---|---|
-| ![Screenshot 1](Screenshots/s1.png) | ![Screenshot 2](Screenshots/s2.png) |
+| ![Screenshot 1](Screenshots/s1.jpg) | ![Screenshot 2](Screenshots/s2.jpg) |
 
 > Place your screenshot files in a `Screenshots/` folder at the project root and name them `s1.png` and `s2.png` (or update the paths above to match your actual files).
 
